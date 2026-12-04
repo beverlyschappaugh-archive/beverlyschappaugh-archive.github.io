@@ -50,7 +50,7 @@ Archival PDFs were obtained from the Valdosta State University Archives and Spec
 
 <a href="/assets/documents/beverly-schappaugh-ftu-june-19-1990-photocopy.jpg" target="_blank" class="document-link"><img src="/assets/documents/beverly-schappaugh-ftu-june-19-1990-photocopy.jpg" alt="Florida Times-Union Jacksonville Florida June 19 1990 article reporting on the death of Beverly Schappaugh Lowndes County teacher found shot to death at Pine Grove Elementary School Valdosta Georgia" class="document-image"></a>
 
-> VALDOSTA, Ga. — Beverly Schappaugh, 48, a Lowndes County fourth-grade teacher, was found dead in her car yesterday with a bullet wound in the left side of her chest, police officials said.
+> VALDOSTA, Ga. - Beverly Schappaugh, 48, a Lowndes County fourth-grade teacher, was found dead in her car yesterday with a bullet wound in the left side of her chest, police officials said.
 >
 > Lying in the passenger seat next to her body was a .38-caliber pistol, Lowndes County Detective Capt. Billy Selph said.
 >
@@ -82,7 +82,7 @@ Archival PDFs were obtained from the Valdosta State University Archives and Spec
 
 <a href="/assets/documents/beverly-schappaugh-ajc-june-19-1990-photocopy.jpg" target="_blank" class="document-link"><img src="/assets/documents/beverly-schappaugh-ajc-june-19-1990-photocopy.jpg" alt="Atlanta Journal-Constitution June 19 1990 article by Robert Bohler reporting on the death of Beverly Kay Schappaugh Lowndes County elementary school teacher found dead at Pine Grove Elementary School Valdosta Georgia" class="document-image"></a>
 
-> VALDOSTA — A Lowndes County elementary school teacher was found dead in her car early Monday morning on the grounds of the school where she works, and authorities have not yet decided whether she shot herself or was killed.
+> VALDOSTA - A Lowndes County elementary school teacher was found dead in her car early Monday morning on the grounds of the school where she works, and authorities have not yet decided whether she shot herself or was killed.
 >
 > Beverly Kay Schappaugh, 48, died of a single gunshot wound to the chest, Lowndes County Sheriff's Department investigators said Monday. Detective Capt. Billy Selph said a .38-caliber pistol with a spent cartridge was found on the front seat beside Ms. Schappaugh's body.
 >
@@ -473,7 +473,7 @@ Archival PDFs were obtained from the Valdosta State University Archives and Spec
 > By DEAN POLING  
 > Times Staff Writer  
 >
-> VALDOSTA — It's been nearly four years since Beverly K. Schappaugh, a Lowndes County school teacher, was found shot to death in her car. And Kimberly Tyson, a family friend of the Schappaughs, says she is furious there has been no arrest in the case.
+> VALDOSTA - It's been nearly four years since Beverly K. Schappaugh, a Lowndes County school teacher, was found shot to death in her car. And Kimberly Tyson, a family friend of the Schappaughs, says she is furious there has been no arrest in the case.
 >
 > Frustration and anger have led Ms. Tyson to circulate a petition throughout the region - a petition demanding justice.
 >
